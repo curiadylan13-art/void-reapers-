@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOID REAPERS — Rocket League Competitive Team</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --void-bg: #070812;
+      --void-surface: #0e1024;
+      --void-blue: #3b82f6;
+      --void-purple: #8b5cf6;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--void-bg);
+      color: #f8fafc;
+      scroll-behavior: smooth;
+    }
+    .font-display {
+      font-family: 'Orbitron', sans-serif;
+    }
+    .hero-glow {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.22), transparent 45%),
+        radial-gradient(circle at 80% 30%, rgba(139, 92, 246, 0.25), transparent 45%),
+        linear-gradient(180deg, #070812 0%, #0b0d1e 100%);
+    }
+    .neon-border {
+      border: 1px solid rgba(139, 92, 246, 0.35);
+      box-shadow: 0 0 28px rgba(59, 130, 246, 0.12), inset 0 0 20px rgba(139, 92, 246, 0.08);
+    }
+    .btn-void {
+      background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+      box-shadow: 0 8px 24px rgba(109, 40, 217, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+    .btn-void:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px rgba(59, 130, 246, 0.45);
+      filter: brightness(1.08);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-violet-600 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#070812]/80 border-b border-indigo-500/20">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <img
+          src="logo-void-reapers.png"
+          alt="Void Reapers Logo"
+          onerror="this.style.display='none'"
+          class="w-9 h-9 rounded-lg object-cover border border-violet-400/40"
+        />
+        <span class="font-display font-extrabold tracking-wider text-base sm:text-lg bg-gradient-to-r from-blue-400 via-indigo-300 to-purple-400 bg-clip-text text-transparent">
+          VOID REAPERS
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#roster" class="hover:text-blue-400 transition">Roster &amp; Rank</a>
+        <a href="#tryhard" class="hover:text-purple-400 transition">Standard</a>
+        <a href="#recruit" class="hover:text-blue-400 transition">Recruiting</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a
+          href="https://www.tiktok.com/@void.reapers3?_r=1&_t=ZN-9CANdINNVSR"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-slate-900/90 hover:bg-slate-800 border border-blue-500/30 text-blue-300 transition"
+        >
+          TikTok
+        </a>
+        <a
+          href="https://discord.gg/bRc9gzW92"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-void px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-white"
+        >
+          Discord
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero-glow border-b border-indigo-500/15 py-16 sm:py-24 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-950/80 border border-violet-500/35 text-xs font-semibold text-indigo-200 mb-6">
+        <span class="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+        ROCKET LEAGUE COMPETITIVE • C1 → SSL
+      </div>
+
+      <h1 class="font-display text-4xl sm:text-6xl font-black tracking-tight mb-5">
+        <span class="bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">
+          VOID REAPERS
+        </span>
+      </h1>
+
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
+        Team competitivo di <strong class="text-white">Rocket League</strong> orientato a scrim, tornei, rotazioni pulite e crescita costante dal <strong class="text-blue-300">Champion 1</strong> fino a <strong class="text-purple-300">Supersonic Legend</strong>.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a href="#recruit" class="btn-void w-full sm:w-auto px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white">
+          Genera Candidatura Roster
+        </a>
+        <a
+          href="https://discord.gg/bRc9gzW92"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base bg-[#0e1024] hover:bg-[#151836] border border-blue-500/40 text-blue-200 transition"
+        >
+          Entra su Discord
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roster & Standard -->
+  <section id="roster" class="max-w-6xl mx-auto px-4 py-14 sm:py-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="neon-border rounded-2xl bg-[#0e1024]/90 p-6">
+        <p class="text-xs font-display uppercase tracking-wider text-blue-400 mb-2">Range Competitivo</p>
+        <h2 class="font-display text-xl font-bold text-white mb-2">Champion 1 — SSL</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Selezioniamo giocatori con meccaniche solide, boost management disciplinato e mentalità competitiva senza tilt.
+        </p>
+      </div>
+
+      <div id="tryhard" class="neon-border rounded-2xl bg-[#0e1024]/90 p-6">
+        <p class="text-xs font-display uppercase tracking-wider text-purple-400 mb-2">Focus di Squadra</p>
+        <h2 class="font-display text-xl font-bold text-white mb-2">Scrim &amp; Comunicazione</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Chiamate chiare in voice, analisi dei replay, posizionamento e preparazione per 2v2, 3v3 e tornei community.
+        </p>
+      </div>
+
+      <div class="neon-border rounded-2xl bg-[#0e1024]/90 p-6">
+        <p class="text-xs font-display uppercase tracking-wider text-indigo-300 mb-2">Canali Ufficiali</p>
+        <h2 class="font-display text-xl font-bold text-white mb-2">Discord &amp; TikTok</h2>
+        <p class="text-sm text-slate-300 leading-relaxed mb-4">
+          Gestione tryout e ruoli sul server Discord; clip, highlights e momenti del team su <span class="text-purple-300 font-medium">@void.reapers3</span>.
+        </p>
+        <div class="flex flex-wrap gap-3 text-xs font-semibold">
+          <a href="https://discord.gg/bRc9gzW92" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:underline">
+            discord.gg/bRc9gzW92 →
+          </a>
+          <a href="https://www.tiktok.com/@void.reapers3?_r=1&_t=ZN-9CANdINNVSR" target="_blank" rel="noopener noreferrer" class="text-purple-400 hover:underline">
+            TikTok @void.reapers3 →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Generatore Candidatura -->
+  <section id="recruit" class="max-w-4xl mx-auto px-4 pb-20">
+    <div class="neon-border rounded-2xl bg-[#0e1024] p-6 sm:p-8">
+      <div class="mb-6">
+        <span class="text-xs font-display uppercase tracking-wider text-purple-400">Recruitment Generator</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white mt-1">
+          Prepara la tua candidatura Void Reapers
+        </h2>
+        <p class="text-sm text-slate-300 mt-2">
+          Compila i campi qui sotto per generare un messaggio pronto da incollare nel canale candidature del nostro Discord.
+        </p>
+      </div>
+
+      <form id="recruitForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label for="epicId" class="block text-xs font-semibold text-slate-300 mb-1.5">Epic ID / Tag in-game</label>
+          <input id="epicId" type="text" required placeholder="Es. Reaper_RL"
+            class="w-full rounded-xl bg-[#070812] border border-indigo-500/30 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-400" />
+        </div>
+
+        <div>
+          <label for="discordTag" class="block text-xs font-semibold text-slate-300 mb-1.5">Username Discord</label>
+          <input id="discordTag" type="text" required placeholder="Es. tuo_username"
+            class="w-full rounded-xl bg-[#070812] border border-indigo-500/30 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-400" />
+        </div>
+
+        <div>
+          <label for="rank" class="block text-xs font-semibold text-slate-300 mb-1.5">Rank Attuale / Peak (C1 – SSL)</label>
+          <select id="rank"
+            class="w-full rounded-xl bg-[#070812] border border-indigo-500/30 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-purple-400">
+            <option value="Champion 1">Champion 1</option>
+            <option value="Champion 2">Champion 2</option>
+            <option value="Champion 3">Champion 3</option>
+            <option value="Grand Champion 1">Grand Champion 1</option>
+            <option value="Grand Champion 2">Grand Champion 2</option>
+            <option value="Grand Champion 3">Grand Champion 3</option>
+            <option value="Supersonic Legend (SSL)">Supersonic Legend (SSL)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="role" class="block text-xs font-semibold text-slate-300 mb-1.5">Ruolo / Modalità preferita</label>
+          <select id="role"
+            class="w-full rounded-xl bg-[#070812] border border-indigo-500/30 px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-purple-400">
+            <option value="2v2 Roster / Scrim">2v2 Roster / Scrim</option>
+            <option value="3v3 Striker / Offensive">3v3 Striker / Offensive</option>
+            <option value="3v3 Midfield / Playmaker">3v3 Midfield / Playmaker</option>
+            <option value="3v3 Third Man / Anchor">3v3 Third Man / Anchor</option>
+            <option value="Substitute / Tryout">Substitute / Tryout</option>
+          </select>
+        </div>
+
+        <div class="sm:col-span-2">
+          <label for="notes" class="block text-xs font-semibold text-slate-300 mb-1.5">Disponibilità oraria &amp; note</label>
+          <textarea id="notes" rows="2" placeholder="Es. Disponibile sere 18:00-22:00, microfono OK, esperienza tornei..."
+            class="w-full rounded-xl bg-[#070812] border border-indigo-500/30 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-400"></textarea>
+        </div>
+
+        <div class="sm:col-span-2 flex flex-wrap items-center gap-3 pt-1">
+          <button type="submit" class="btn-void px-5 py-2.5 rounded-xl text-sm font-semibold text-white">
+            Genera Messaggio
+          </button>
+          <button type="button" id="copyBtn"
+            class="px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 hover:bg-slate-800 border border-blue-500/35 text-blue-200 transition">
+            Copia Testo
+          </button>
+          <span id="copyFeedback" class="text-xs text-emerald-400 font-medium hidden">Copiato negli appunti!</span>
+        </div>
+      </form>
+
+      <div class="mt-6">
+        <label for="outputBox" class="block text-xs font-semibold text-slate-400 mb-1.5">Anteprima messaggio da incollare su Discord</label>
+        <textarea id="outputBox" rows="6" readonly
+          class="w-full rounded-xl bg-[#070812] border border-purple-500/30 p-3.5 text-xs sm:text-sm text-indigo-100 font-mono leading-relaxed focus:outline-none">Compila il modulo sopra e premi "Genera Messaggio" per creare la tua candidatura VOID REAPERS.</textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-indigo-500/15 py-8 px-4 text-center text-xs text-slate-400">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <span>© <span id="year"></span> VOID REAPERS • Rocket League Competitive</span>
+      <div class="flex items-center gap-5">
+        <a href="https://discord.gg/bRc9gzW92" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition">Discord</a>
+        <a href="https://www.tiktok.com/@void.reapers3?_r=1&_t=ZN-9CANdINNVSR" target="_blank" rel="noopener noreferrer" class="hover:text-purple-400 transition">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('recruitForm');
+    const outputBox = document.getElementById('outputBox');
+    const copyBtn = document.getElementById('copyBtn');
+    const copyFeedback = document.getElementById('copyFeedback');
+
+    function buildApplication() {
+      const epic = document.getElementById('epicId').value.trim() || 'Non specificato';
+      const disc = document.getElementById('discordTag').value.trim() || 'Non specificato';
+      const rank = document.getElementById('rank').value;
+      const role = document.getElementById('role').value;
+      const notes = document.getElementById('notes').value.trim() || 'Nessuna nota aggiuntiva';
+
+      return [
+        '⚔️ **CANDIDATURA — VOID REAPERS (Rocket League)**',
+        `• **Epic ID:** ${epic}`,
+        `• **Discord:** ${disc}`,
+        `• **Rank (C1–SSL):** ${rank}`,
+        `• **Ruolo / Modalità:** ${role}`,
+        `• **Disponibilità & Note:** ${notes}`
+      ].join('\n');
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      outputBox.value = buildApplication();
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      const textToCopy = outputBox.value;
+      try {
+        await navigator.clipboard.writeText(textToCopy);
+      } catch {
+        outputBox.select();
+        document.execCommand('copy');
+      }
+      copyFeedback.classList.remove('hidden');
+      setTimeout(() => copyFeedback.classList.add('hidden'), 2500);
+    });
+  </script>
+</body>
+</html>
